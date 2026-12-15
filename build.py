@@ -184,7 +184,7 @@ def gallery_html(key):
     imgs = []
     for idx, f in enumerate(files):
         cls = " class=\"wide\"" if idx == 0 else ""
-        imgs.append(f'<img src="./img/{os.path.basename(f)}" alt="다낭 가라오케 이미지" loading="lazy"{cls}>')
+        imgs.append(f'<img src="./img/{os.path.basename(f)[4:] if os.path.basename(f).startswith("opt_") else os.path.basename(f)}" alt="다낭 가라오케 이미지" loading="lazy"{cls}>')
     return '<div class="gallery">' + "\n".join(imgs) + '</div>'
 
 def reviews_html(revs):

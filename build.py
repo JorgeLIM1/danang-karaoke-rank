@@ -214,7 +214,7 @@ for p in PLACES:
 <meta property="og:title" content="{p["name"]} — 다낭 가라오케 {p["rank"]}위">
 <meta property="og:description" content="구글 {p["rating"]} / 후기 {p["reviews"]}개 · {p["intro"][:80]}">
 <meta property="og:image" content="./img/{p["key"]}_1.jpg">
-<link rel="canonical" href="https://danang-karaoke-rank.example.com/{p["key"]}.html">
+<link rel="canonical" href="https://danangvipktv.com/{p["key"]}.html">
 <script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>
 <style>{DCSS}</style>
 </head>
@@ -262,7 +262,7 @@ for p in PLACES:
 jsonld_list = {
     "@context":"https://schema.org","@type":"ItemList",
     "name":"다낭 가라오케 추천 랭킹 TOP8","itemListOrder":"https://schema.org/ItemListOrderAscending","numberOfItems":8,
-    "itemListElement":[{"@type":"ListItem","position":p["rank"],"name":p["name"],"url":f"https://danang-karaoke-rank.example.com/{p['key']}.html"} for p in PLACES]
+    "itemListElement":[{"@type":"ListItem","position":p["rank"],"name":p["name"],"url":f"https://danangvipktv.com/{p['key']}.html"} for p in PLACES]
 }
 
 faq_schema = {
@@ -284,7 +284,7 @@ index = f'''<!DOCTYPE html>
 <meta property="og:title" content="다낭 가라오케 추천 랭킹 TOP8 (2026)">
 <meta property="og:description" content="1위 벤츠 · 2위 준코 · 3위 에덴. 사진·구글 리뷰까지 넣은 다낭 가라오케 완전 랭킹.">
 <meta property="og:image" content="./img/benz_1.jpg">
-<link rel="canonical" href="https://danang-karaoke-rank.example.com/">
+<link rel="canonical" href="https://danangvipktv.com/">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="keywords" content="다낭가라오케, 다낭 가라오케 추천, 다낭 가라오케 예약, 다낭 한인 가라오케, 다낭 노래방, 다낭 밤문화, 다낭 가라오케 가격">
 <script type="application/ld+json">{json.dumps(jsonld_list, ensure_ascii=False)}</script>

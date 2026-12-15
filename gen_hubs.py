@@ -116,6 +116,7 @@ def page(kor_dir, title, desc, badge, h1_sub, body_html, faqs, gal_keys):
 <meta property="og:image" content="../img/benz_1.jpg">
 <meta property="og:type" content="article">
 <meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="shortcut icon" href="/favicon.ico">
 <link rel="canonical" href="{url}">
 <script type="application/ld+json">{json.dumps(faq_schema, ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(bc_schema, ensure_ascii=False)}</script>

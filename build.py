@@ -251,6 +251,7 @@ for p in PLACES:
 <meta property="og:image" content="../img/{p["key"]}_1.jpg">
 <meta property="og:type" content="website">
 <meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="shortcut icon" href="/favicon.ico">
 <link rel="canonical" href="{url}">
 <script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>
 <style>{DCSS}</style>
@@ -311,6 +312,7 @@ index = f'''<!DOCTYPE html>
 <meta property="og:type" content="website">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="keywords" content="다낭가라오케, 다낭 가라오케 추천, 다낭 가라오케 예약, 다낭 한인 가라오케, 다낭 노래방, 다낭 밤문화, 다낭 가라오케 가격, 벤츠 가라오케, 준코 가라오케, 에덴 가라오케">
+<link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="shortcut icon" href="/favicon.ico">
 <link rel="canonical" href="{DOMAIN}/">
 <script type="application/ld+json">{json.dumps(jsonld_list, ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(faq_schema, ensure_ascii=False)}</script>

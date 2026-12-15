@@ -231,15 +231,15 @@ for p in PLACES:
 <section class="dsec"><h2>핵심 포인트</h2><ul>{points_li}</ul></section>
 {rev_html}
 <section class="dsec"><h2>가격 (2026 기준)</h2><p class="price">스몰룸 1인 $35~50 / 미디엄 $45~65 / VIP $60~90 (세트 기준, 매장별 상이)</p><p style="color:var(--sub);font-size:.88rem;margin-top:8px">{p["hours"]} · 매장·시즌에 따라 변동 가능. 정확한 가격은 카톡 문의.</p></section>
-<section class="dsec"><h2>방문 팁</h2><p>{p["intro"][:60]}… 인원·날짜 확정 후 예약하는 게 안전합니다. 김부장 카톡 한 통이면 세팅 끝.</p></section>
+<section class="dsec"><h2>방문 팁</h2><p>{p["intro"][:60]}… 인원·날짜 확정 후 예약하는 게 안전합니다. 카톡 한 통이면 세팅 끝.</p></section>
 <section class="dsec"><h2>예약은 한 통이면 끝</h2><ul>
-<li><strong>카카오톡 ID: vn66</strong> — 날짜·인원·매장 보내주시면 예약·픽업·초이스까지</li>
-<li><strong>텔레그램: @vn2299</strong></li>
+<li><strong>카카오톡 오픈채팅</strong> — 날짜·인원·매장 보내주시면 예약·픽업·초이스까지</li>
+<li><strong>텔레그램: @VILLAYOGI</strong></li>
 <li>예약금 없음 · 정찰제 · 한국어 상담 연중무휴</li>
 </ul></section>
 <a class="back" href="./index.html">← 다낭 가라오케 TOP8 전체 보기</a>
 </main>
-<div class="cta"><a class="kakao" href="https://open.kakao.com/o/vn66">카카오톡으로 예약하기</a><a class="tg" href="https://t.me/vn2299">텔레그램으로 예약</a></div>
+<div class="cta"><a class="kakao" href="https://qr.kakao.com/talk/5SsC_UYoEzjwfa5_zrsySRfTflE-">카카오톡으로 예약하기</a><a class="tg" href="https://t.me/VILLAYOGI">텔레그램으로 예약</a></div>
 <footer>© 2026 다낭 가라오케 랭킹</footer>
 </body>
 </html>'''
@@ -265,29 +265,41 @@ jsonld_list = {
     "itemListElement":[{"@type":"ListItem","position":p["rank"],"name":p["name"],"url":f"https://danang-karaoke-rank.example.com/{p['key']}.html"} for p in PLACES]
 }
 
+faq_schema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {"@type": "Question", "name": "다낭 가라오케 가격은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "매장과 룸 등급에 따라 다릅니다. 보통 스몰룸 1인 35~50달러, 미디엄 45~65달러, VIP룸 60~90달러 수준이며, 세트 기준으로 매장별 상이합니다."}},
+        {"@type": "Question", "name": "다낭 가라오케 예약은 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "카카오톡 오픈채팅(https://qr.kakao.com/talk/5SsC_UYoEzjwfa5_zrsySRfTflE-) 또는 텔레그램(@VILLAYOGI)으로 날짜·인원·매장을 보내주시면 예약·픽업·초이스까지 한 번에 처리해 드립니다. 예약금 없이 정찰제입니다."}},
+        {"@type": "Question", "name": "다낭 가라오케 추천 매장은 어디인가요?", "acceptedAnswer": {"@type": "Answer", "text": "2026년 12월 구글 리뷰 기준 1위 벤츠 가라오케(팜반동 한인촌, 4.9점/후기 264개), 2위 준코 가라오케(한강, 4.5점/409개), 3위 에덴 가라오케(24시간 영업, 4.9점/696개)입니다."}}
+    ]
+}
 index = f'''<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>다낭 가라오케 추천 랭킹 TOP8 | 가격·리뷰·예약 한곳에서 (2026)</title>
-<meta name="description" content="다낭 가라오케 TOP8 종합 랭킹. 1위 벤츠, 2위 준코, 3위 에덴. 구글 리뷰·별점·사진과 통합 예약까지 — 카톡 vn66.">
+<meta name="description" content="다낭 가라오케 TOP8 종합 랭킹. 1위 벤츠, 2위 준코, 3위 에덴. 구글 리뷰·별점·사진과 통합 예약까지 — 카톡 오픈채팅.">
 <meta property="og:title" content="다낭 가라오케 추천 랭킹 TOP8 (2026)">
 <meta property="og:description" content="1위 벤츠 · 2위 준코 · 3위 에덴. 사진·구글 리뷰까지 넣은 다낭 가라오케 완전 랭킹.">
 <meta property="og:image" content="./img/benz_1.jpg">
 <link rel="canonical" href="https://danang-karaoke-rank.example.com/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="keywords" content="다낭가라오케, 다낭 가라오케 추천, 다낭 가라오케 예약, 다낭 한인 가라오케, 다낭 노래방, 다낭 밤문화, 다낭 가라오케 가격">
 <script type="application/ld+json">{json.dumps(jsonld_list, ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps(faq_schema, ensure_ascii=False)}</script>
 <style>{CSS}</style>
 </head>
 <body>
 <header class="hero">
   <span class="badge">2026 시즌 업데이트</span>
   <h1>다낭 가라오케 <em>TOP 8</em> 통합 랭킹</h1>
-  <p>1위 벤츠 · 2위 준코 · 3위 에덴 — 구글 리뷰·사진까지 검증한 매장만 랭킹에 담았습니다.<br>예약은 한 사람, 김부장(카톡 vn66)이 전부 받습니다.</p>
+  <p>1위 벤츠 · 2위 준코 · 3위 에덴 — 구글 리뷰·사진까지 검증한 매장만 랭킹에 담았습니다.<br>예약은 한 사람, 카카오톡 오픈채팅이 전부 받습니다.</p>
 </header>
 <nav class="reserve-bar">
-  <a class="kakao" href="https://open.kakao.com/o/vn66">카카오톡 예약 (vn66)</a>
-  <a class="tg" href="https://t.me/vn2299">텔레그램 예약 (@vn2299)</a>
+  <a class="kakao" href="https://qr.kakao.com/talk/5SsC_UYoEzjwfa5_zrsySRfTflE-">카카오톡 예약</a>
+  <a class="tg" href="https://t.me/VILLAYOGI">텔레그램 예약</a>
 </nav>
 <main class="wrap">
 {''.join(rank_cards)}
@@ -301,10 +313,10 @@ index = f'''<!DOCTYPE html>
 <li>구글 지도 평점·후기 수 (2026년 12월 직접 확인)</li>
 <li>한국인 사장님/한인 직영 여부, 정찰제 운영 여부</li>
 <li>출근 인원(초이스 가능성), 한국어 서비스 수준</li>
-<li>한국인들이 자주 가는 곳 여부 (베트남 김부장 가이드 교차 확인)</li>
+<li>한국인들이 자주 가는 곳 여부 (한인 가이드 사이트 교차 확인)</li>
 </ul></section>
 </main>
-<footer>© 2026 다낭 가라오케 랭킹 · 예약: 카카오톡 vn66 / 텔레그램 @vn2299</footer>
+<footer>© 2026 다낭 가라오케 랭킹 · 예약: 카카오톡 오픈채팅 / 텔레그램 @VILLAYOGI</footer>
 </body>
 </html>'''
 

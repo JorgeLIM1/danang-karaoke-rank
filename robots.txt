@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://danangvipktv.com/sitemap.xml
+Sitemap: https://dn-karaoke.com/sitemap.xml

@@ -5,7 +5,7 @@ import os, json
 from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-DOMAIN = "https://danangvipktv.com"
+DOMAIN = "https://dn-karaoke.com"
 KOR = {
     "benz": "벤츠-가라오케", "junko": "준코-가라오케", "eden": "에덴-가라오케",
     "audi": "아우디-가라오케", "uptown": "업타운-가라오케", "the9": "더나인-가라오케",

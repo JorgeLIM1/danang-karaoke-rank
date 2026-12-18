@@ -7,7 +7,7 @@ from urllib.parse import quote
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DIST = os.path.join(ROOT, "dist", "client")
 IMG = os.path.join(ROOT, "static-img")
-DOMAIN = "https://danangvipktv.com"
+DOMAIN = "https://dn-karaoke.com"
 
 KOR = {
     "benz": "벤츠-가라오케", "junko": "준코-가라오케", "eden": "에덴-가라오케",
@@ -360,7 +360,7 @@ with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
 
 # ---- CNAME for GitHub Pages custom domain ----
 with open(os.path.join(ROOT, "CNAME"), "w") as f:
-    f.write("danangvipktv.com\n")
+    f.write("dn-karaoke.com\n")
 
 # ---- sitemap + robots with Korean URLs ----
 urls = [("index.html", "1.0")] + [(f"{KOR[p['key']]}/", "0.9") for p in PLACES]
@@ -371,6 +371,6 @@ sm.append("</urlset>")
 with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
     f.write("\n".join(sm))
 with open(os.path.join(ROOT, "robots.txt"), "w") as f:
-    f.write("User-agent: *\nAllow: /\nSitemap: https://danangvipktv.com/sitemap.xml\n")
+    f.write("User-agent: *\nAllow: /\nSitemap: https://dn-karaoke.com/sitemap.xml\n")
 
 print("done — Korean keyword URLs generated")
